@@ -1,6 +1,7 @@
 # Project Updates
 
 ## To-Do
+- Release v1.0.0 (Created: 2025-10-17T09:51:51Z)
 - chore: review current setup to test wiki (Created: 2025-10-17T07:47:42Z)
 - “chore: automate deployment” (label: devops). (Created: 2025-10-15T14:51:33Z)
 - “fix: handle empty TODO list” (label: bug). (Created: 2025-10-15T14:51:07Z)
