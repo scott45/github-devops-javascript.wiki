@@ -1,13 +1,13 @@
 # Project Updates
 
 ## To-Do
-- Test new wiki (Created: 2025-10-17T07:56:40Z)
 - chore: review current setup to test wiki (Created: 2025-10-17T07:47:42Z)
 - “chore: automate deployment” (label: devops). (Created: 2025-10-15T14:51:33Z)
 - “fix: handle empty TODO list” (label: bug). (Created: 2025-10-15T14:51:07Z)
 - “feat: add GET /todos” (label: enhancement, milestone: v1.0). (Created: 2025-10-15T14:50:09Z)
 
 ## Done
+- Test new wiki (Created: 2025-10-17T07:56:40Z)
 - feat: test subheadings (Created: 2025-10-17T07:28:07Z)
 - enhance: add subheadings for PRs in wiki (Created: 2025-10-17T07:16:44Z)
 - enhance: dynamic tag with PR number and commit hash for dev and fix bug templates (Created: 2025-10-16T14:07:38Z)
